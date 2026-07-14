@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Christian John Blanco — Portfolio | BSIT student, UI/UX & Web Developer" />
+  <title>Christian John Blanco — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+
+  <header class="nav-wrap" id="navbar">
+    <nav class="nav container" role="navigation" aria-label="Main Navigation">
+      <a class="brand" href="#home">C. Blanco</a>
+      <button id="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <ul id="nav-list" class="nav-list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <p class="greeting">Hello,</p>
+          <p class="i-am">I'm</p>
+          <h1 class="name"><span id="typed-name"></span></h1>
+          <p class="degree">Bachelor of Science in Information Technology</p>
+          <p class="school">Consolatrix College of Toledo City</p>
+          <blockquote class="quote">"Building innovative digital experiences through code, creativity, and continuous growth."</blockquote>
+
+          <div class="status-row">
+            <span class="status-badge" aria-live="polite"><span class="dot pulse"></span> Available for Opportunities</span>
+          </div>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="assets/Christian_John_Blanco_Resume.pdf" download>Download Resume</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="profile-orbit">
+            <div class="profile-border"></div>
+            <img src="assets/profile.jpg" alt="Portrait of Christian John Blanco" class="profile" loading="lazy">
+            <div class="profile-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-decor">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="shape shape-1"></div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="mouse"><div class="wheel"></div></div>
+        <div class="arrow"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="glass card about-card">
+            <h3>Christian John Blanco</h3>
+            <p><strong>Age:</strong> 22</p>
+            <p><strong>Birthday:</strong> February 13, 2004</p>
+            <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
+            <p><strong>School:</strong> Consolatrix College of Toledo City</p>
+            <p class="lead">I am a passionate Information Technology student who enjoys creating modern digital experiences, learning emerging technologies, solving real-world problems, and continuously improving my programming and design skills. My goal is to become a highly skilled software developer capable of building innovative, efficient, and user-centered applications.</p>
+          </div>
+
+          <div>
+            <div class="stats glass">
+              <div class="stat">
+                <div class="stat-value" data-target="22">0</div>
+                <div class="stat-label">Years Old</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value" data-target="BSIT">BSIT</div>
+                <div class="stat-label">Program</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value" data-target="100">0</div>
+                <div class="stat-label">Dedicated (%)</div>
+              </div>
+            </div>
+
+            <div class="skills glass">
+              <h4>Skills</h4>
+              <div class="skill"><label>HTML</label><div class="bar" data-percent="95"><div class="fill" style="width:0%"></div></div></div>
+              <div class="skill"><label>CSS</label><div class="bar" data-percent="92"><div class="fill" style="width:0%"></div></div></div>
+              <div class="skill"><label>JavaScript</label><div class="bar" data-percent="88"><div class="fill" style="width:0%"></div></div></div>
+              <div class="skill"><label>Python</label><div class="bar" data-percent="75"><div class="fill" style="width:0%"></div></div></div>
+              <div class="skill"><label>Java</label><div class="bar" data-percent="70"><div class="fill" style="width:0%"></div></div></div>
+              <div class="skill"><label>MySQL</label><div class="bar" data-percent="68"><div class="fill" style="width:0%"></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="glass project-card">
+            <div class="project-icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>Building responsive, accessible, and performant websites using semantic HTML, modern CSS, and vanilla JavaScript.</p>
+          </article>
+
+          <article class="glass project-card">
+            <div class="project-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>Crafting intuitive interfaces and polished user journeys focused on clarity and delight.</p>
+          </article>
+
+          <article class="glass project-card">
+            <div class="project-icon">💻</div>
+            <h3>Programming</h3>
+            <p>Solving problems through software development, algorithms, and real-world applications.</p>
+          </article>
+        </div>
+
+        <div class="hobbies glass">
+          <h4>Hobbies</h4>
+          <ul class="hobby-list">
+            <li>Coding</li>
+            <li>Learning New Technologies</li>
+            <li>Gaming</li>
+            <li>Listening to Music</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="glass contact-card">
+              <h4>Phone</h4>
+              <p>09929440092</p>
+            </div>
+            <div class="glass contact-card">
+              <h4>Email</h4>
+              <p><a href="mailto:example@email.com">example@email.com</a></p>
+            </div>
+            <div class="glass contact-card">
+              <h4>Location</h4>
+              <p>Toledo City</p>
+            </div>
+          </div>
+
+          <form id="contact-form" class="glass contact-form" novalidate>
+            <label class="field">
+              <input type="text" id="name" name="name" required>
+              <span class="label">Name</span>
+            </label>
+            <label class="field">
+              <input type="email" id="email" name="email" required>
+              <span class="label">Email</span>
+            </label>
+            <label class="field">
+              <input type="text" id="subject" name="subject">
+              <span class="label">Subject</span>
+            </label>
+            <label class="field">
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <span class="label">Message</span>
+            </label>
+            <button type="submit" class="btn primary">Send Message</button>
+            <div id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Christian John Blanco</div>
+      <div>Designed with ❤️ and Passion for Technology</div>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GH</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
